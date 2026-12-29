@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "flecha_ender",
+	"version": "${version}",
+	"name": "Flecha do Ender",
+	"description": "Flecha que teleporta o atirador para onde cair.",
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": ["dev.flechaender.FlechaEnderMod"]
+	},
+	"mixins": ["flecha_ender.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
