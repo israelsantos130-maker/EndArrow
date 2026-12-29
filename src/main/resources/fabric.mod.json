@@ -4,7 +4,7 @@
 	"version": "${version}",
 	"name": "Flecha do Ender",
 	"description": "Flecha que teleporta o atirador para onde cair.",
-	"license": "MIT",
+	"license": "CC0-1.0",
 	"environment": "*",
 	"entrypoints": {
 		"main": ["dev.flechaender.FlechaEnderMod"]

@@ -15,3 +15,6 @@ Funciona em arco e besta. Ao acertar um bloco ou criatura, você é teleportado.
 `gradlew.bat build` (Windows) ou `./gradlew build`. O .jar fica em build/libs.
 
 Para jogar: Fabric Loader 0.20.1 ou mais novo e Fabric API na pasta mods.
+
+## Licença
+CC0 1.0 (domínio público): copie, modifique, redistribua ou venda, sem pedir permissão nem dar crédito.
